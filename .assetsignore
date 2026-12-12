@@ -1,0 +1,14 @@
+.git/
+.gitignore
+.assetsignore
+.venv/
+__pycache__/
+pdfs/
+extracted_text/
+*.py
+*.ps1
+requirements.txt
+AGENTS.md.txt
+README.md
+wrangler.jsonc
+batch_*.json

@@ -1,0 +1,13 @@
+{
+  "name": "hk-esr-dashboard",
+  "compatibility_date": "2026-12-12",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "assets": {
+    "directory": "."
+  }
+}
